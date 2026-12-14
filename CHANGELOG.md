@@ -1,5 +1,9 @@
 # Release Notes for Cookie banner
 
+## 1.0.23-beta - 2026-12-14
+
+- Updated `nesbot/carbon` dependency to `^3.8.4`
+
 ## 1.0.22-beta - 2026-11-22
 
 - Fixed preferences link conditional
